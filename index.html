@@ -1094,70 +1094,73 @@
       .nav-actions {
         gap: 6px;
       }
-       
+
 /* =====================================
    SUBORA NEW YEAR OFFER
 ===================================== */
 
 .subora-newyear {
-  padding: 65px 6%;
+  width: 100%;
+  padding: 75px 6%;
   background: #eee8dd;
   text-align: center;
-  width: 100%;
+  box-sizing: border-box;
 }
 
 .subora-newyear-inner {
-  max-width: 1050px;
+  width: 100%;
+  max-width: 1150px;
   margin: 0 auto;
-  padding: 55px 25px;
+  padding: 70px 30px;
   border: 1px solid #c7b69d;
   background: #f8f5ef;
+  box-sizing: border-box;
 }
 
 .subora-offer-label {
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 4px;
   color: #a68a61;
-  margin-bottom: 17px;
+  margin-bottom: 20px;
 }
 
 .subora-newyear h2 {
   font-family: "Cormorant Garamond", serif;
-  font-size: clamp(32px, 5vw, 52px);
+  font-size: clamp(36px, 4.5vw, 58px);
   font-weight: 500;
-  line-height: 1.15;
+  line-height: 1.2;
   color: #211b17;
   margin: 0;
 }
 
 .subora-discount {
   font-family: "Cormorant Garamond", serif;
-  font-size: clamp(65px, 10vw, 105px);
+  font-size: clamp(75px, 9vw, 115px);
   line-height: 1.1;
   color: #a68a61;
-  margin: 15px 0;
+  margin: 18px 0;
 }
 
 .subora-offer-description {
   color: #81766c;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.9;
-  margin: 12px auto 20px;
+  margin: 15px auto 22px;
 }
 
 .subora-offer-dates {
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 2px;
   color: #604b3d;
-  margin-bottom: 28px;
+  margin-bottom: 30px;
 }
 
 .subora-offer-button {
   display: inline-block;
   background: #211b17;
   color: #fff;
-  padding: 15px 30px;
-  font-size: 10px;
+  padding: 16px 34px;
+  font-size: 11px;
   letter-spacing: 2px;
   text-decoration: none;
   transition: background 0.25s ease;
@@ -1169,25 +1172,34 @@
 
 .subora-offer-note {
   font-family: "Cormorant Garamond", serif;
-  font-size: 18px;
+  font-size: 19px;
   color: #81766c;
-  margin-top: 25px;
+  margin-top: 28px;
   font-style: italic;
 }
 
-/* MOBILE RESPONSIVE DESIGN */
+/* TABLET AND MOBILE RESPONSIVE DESIGN */
 
 @media (max-width: 650px) {
   .subora-newyear {
-    padding: 40px 5%;
+    padding: 45px 5%;
   }
 
   .subora-newyear-inner {
-    padding: 40px 15px;
+    padding: 45px 18px;
+  }
+
+  .subora-newyear h2 {
+    font-size: 36px;
+  }
+
+  .subora-discount {
+    font-size: 75px;
   }
 
   .subora-offer-description {
     max-width: 280px;
+    font-size: 13px;
   }
 
   .subora-offer-label {
