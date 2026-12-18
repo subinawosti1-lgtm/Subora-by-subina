@@ -36,11 +36,6 @@ Discover different styles, explore our collections and find the perfect bag for 
 
 *Carry Your Own Elegance.*
 
----
-
-## Project Information
-
-- **Brand:** SUBORA
 - **Founder / Brand Signature:** Subina
 - **Category:** Fashion & Accessories
 - **Website:** Online Bag Store
