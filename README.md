@@ -35,7 +35,6 @@ Discover different styles, explore our collections and find the perfect bag for 
 **SUBORA — A Label by Subina.**
 
 *Carry Your Own Elegance.*
-
 - **Founder / Brand Signature:** Subina
 - **Category:** Fashion & Accessories
 - **Website:** Online Bag Store
