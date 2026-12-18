@@ -1179,6 +1179,126 @@
     font-size: 21px;
   }
     }
+    
+/* =====================================
+   SUBORA PRICE GUIDE
+===================================== */
+
+.subora-price-guide {
+  padding: 65px 6%;
+  background: #f8f5ef;
+  text-align: center;
+  width: 100%;
+}
+
+.price-guide-inner {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 55px 45px;
+  background: #eee8dd;
+  border: 1px solid #c7b69d;
+}
+
+.price-guide-label {
+  color: #81766c;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.price-guide-inner h2 {
+  color: #604b3d;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.price-guide-description {
+  color: #81766c;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+.price-guide-line {
+  width: 75px;
+  height: 1px;
+  background: #a68a61;
+  margin: 30px auto;
+}
+
+.price-guide-list {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.price-guide-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 19px 5px;
+  border-bottom: 1px solid #c7b69d;
+  text-align: left;
+}
+
+.price-guide-item span {
+  color: #604b3d;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.price-guide-item strong {
+  color: #a68a61;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.price-guide-note {
+  color: #81766c;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 17px;
+  font-style: italic;
+  margin-top: 30px;
+}
+
+/* PRICE GUIDE MOBILE DESIGN */
+
+@media (max-width: 600px) {
+  .subora-price-guide {
+    padding: 40px 5%;
+  }
+
+  .price-guide-inner {
+    padding: 40px 18px;
+  }
+
+  .price-guide-inner h2 {
+    font-size: 27px;
+    letter-spacing: 2px;
+  }
+
+  .price-guide-item {
+    padding: 16px 0;
+    gap: 8px;
+  }
+
+  .price-guide-item span {
+    font-size: 12px;
+  }
+
+  .price-guide-item strong {
+    font-size: 12px;
+  }
+
+  .price-guide-description {
+    font-size: 13px;
+  }
+}
   </style>
 </head>
 
@@ -1354,6 +1474,58 @@
         </div>
       </div>
     </section>
+
+<!-- SUBORA PRICE GUIDE -->
+<section class="subora-price-guide">
+  <div class="price-guide-inner">
+
+    <p class="price-guide-label">THE SUBORA COLLECTION</p>
+
+    <h2>OUR PRICE GUIDE</h2>
+
+    <p class="price-guide-description">
+      Discover timeless elegance across our collections.
+      Find a style that suits your occasion and budget.
+    </p>
+
+    <div class="price-guide-line"></div>
+
+    <div class="price-guide-list">
+
+      <div class="price-guide-item">
+        <span>Western Collection</span>
+        <strong>NPR 1,800 – 3,600</strong>
+      </div>
+
+      <div class="price-guide-item">
+        <span>Traditional Collection</span>
+        <strong>NPR 1,800 – 3,200</strong>
+      </div>
+
+      <div class="price-guide-item">
+        <span>Bridal Collection</span>
+        <strong>NPR 3,400 – 4,800</strong>
+      </div>
+
+      <div class="price-guide-item">
+        <span>Everyday Collection</span>
+        <strong>NPR 1,900 – 4,200</strong>
+      </div>
+
+      <div class="price-guide-item">
+        <span>Party Collection</span>
+        <strong>NPR 2,200 – 3,200</strong>
+      </div>
+
+    </div>
+
+    <p class="price-guide-note">
+      Elegance in every detail. Style for every occasion.
+    </p>
+
+  </div>
+</section>
+<!-- END SUBORA PRICE GUIDE -->
 
 <!-- SUBORA NEW YEAR OFFER -->
 <section class="subora-newyear">
