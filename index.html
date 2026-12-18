@@ -1,0 +1,1930 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SUBORA – A Label by Subina. Discover elegant handbags, traditional bags, bridal bags and everyday luxury.">
+  <title>SUBORA | A Label by Subina</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --cream: #f8f5ef;
+      --ivory: #eee8dd;
+      --brown: #604b3d;
+      --dark: #211b17;
+      --muted: #81766c;
+      --gold: #a68a61;
+      --white: #fff;
+      --border: #e5ded4;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--dark);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.6;
+    }
+
+    button, input, textarea {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+    }
+
+    .announcement {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 9px 15px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(248,245,239,.96);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+    }
+
+    .navbar {
+      max-width: 1400px;
+      margin: auto;
+      min-height: 82px;
+      padding: 12px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .brand {
+      text-align: center;
+      line-height: 1;
+    }
+
+    .brand-name {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 37px;
+      font-weight: 600;
+      letter-spacing: 8px;
+    }
+
+    .brand-subtitle {
+      font-size: 9px;
+      letter-spacing: 3px;
+      margin-top: 7px;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      transition: .2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .icon-button {
+      border: 0;
+      background: transparent;
+      color: var(--dark);
+      font-size: 12px;
+      letter-spacing: 1px;
+      position: relative;
+    }
+
+    .count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--brown);
+      color: white;
+      border-radius: 50%;
+      width: 17px;
+      height: 17px;
+      font-size: 10px;
+      margin-left: 3px;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 0;
+      font-size: 23px;
+    }
+
+    .hero {
+      min-height: 650px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(20,16,13,.68), rgba(20,16,13,.08)),
+        url("https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=2000&q=90") center 45% / cover;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 1400px;
+      width: 100%;
+      margin: auto;
+      padding: 80px 8%;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(58px, 8vw, 105px);
+      font-weight: 400;
+      line-height: .98;
+      max-width: 650px;
+    }
+
+    .hero p {
+      margin: 25px 0 32px;
+      font-size: 13px;
+      letter-spacing: 1px;
+      max-width: 430px;
+      color: #f1eae1;
+    }
+
+    .button {
+      display: inline-block;
+      border: 1px solid var(--dark);
+      background: var(--dark);
+      color: white;
+      padding: 14px 28px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      transition: .25s;
+    }
+
+    .button:hover {
+      background: transparent;
+      color: var(--dark);
+    }
+
+    .button-light {
+      background: white;
+      border-color: white;
+      color: var(--dark);
+    }
+
+    .button-light:hover {
+      color: white;
+      border-color: white;
+    }
+
+    .section {
+      padding: 95px 6%;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-heading .eyebrow {
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .section-heading h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 500;
+      font-size: clamp(38px, 5vw, 57px);
+      line-height: 1.1;
+    }
+
+    .section-heading p {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 13px;
+    }
+
+    .intro {
+      max-width: 760px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .intro p {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 25px;
+      line-height: 1.65;
+      color: var(--brown);
+    }
+
+    .categories {
+      background: var(--ivory);
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      max-width: 1400px;
+      margin: auto;
+    }
+
+    .category-card {
+      position: relative;
+      overflow: hidden;
+      height: 350px;
+      background: #ddd;
+      cursor: pointer;
+    }
+
+    .category-card img {
+      height: 100%;
+      object-fit: cover;
+      transition: transform .6s;
+    }
+
+    .category-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .category-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(transparent 35%, rgba(0,0,0,.65));
+    }
+
+    .category-info {
+      position: absolute;
+      bottom: 25px;
+      left: 22px;
+      color: white;
+      z-index: 2;
+    }
+
+    .category-info h3 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 30px;
+      font-weight: 500;
+    }
+
+    .category-info span {
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .shop-section {
+      max-width: 1500px;
+      margin: auto;
+    }
+
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 35px;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      padding: 10px 17px;
+      color: var(--muted);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: .2s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--dark);
+      color: white;
+      border-color: var(--dark);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px 18px;
+    }
+
+    .product-card {
+      min-width: 0;
+    }
+
+    .product-image {
+      position: relative;
+      height: 330px;
+      background: var(--ivory);
+      overflow: hidden;
+    }
+
+    .product-image img {
+      height: 100%;
+      object-fit: cover;
+      transition: transform .5s;
+    }
+
+    .product-card:hover .product-image img {
+      transform: scale(1.045);
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 13px;
+      left: 13px;
+      background: var(--cream);
+      padding: 6px 10px;
+      font-size: 9px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .wishlist-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 35px;
+      height: 35px;
+      border: 0;
+      border-radius: 50%;
+      background: rgba(255,255,255,.92);
+      font-size: 19px;
+      color: var(--dark);
+    }
+
+    .wishlist-btn.selected {
+      color: #a34444;
+    }
+
+    .product-info {
+      padding: 15px 2px;
+    }
+
+    .product-category {
+      color: var(--gold);
+      text-transform: uppercase;
+      font-size: 9px;
+      letter-spacing: 1.5px;
+    }
+
+    .product-info h3 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 23px;
+      font-weight: 600;
+      margin: 4px 0;
+    }
+
+    .price {
+      font-size: 13px;
+      color: var(--brown);
+      margin-bottom: 12px;
+    }
+
+    .product-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .small-btn {
+      flex: 1;
+      border: 1px solid var(--dark);
+      background: transparent;
+      padding: 10px 5px;
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: .2s;
+    }
+
+    .small-btn:hover {
+      background: var(--dark);
+      color: white;
+    }
+
+    .small-btn.primary {
+      background: var(--dark);
+      color: white;
+    }
+
+    .small-btn.primary:hover {
+      background: var(--brown);
+    }
+
+    .story {
+      background: #e9e1d6;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      padding: 0;
+    }
+
+    .story-image {
+      min-height: 570px;
+      background: url("https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1200&q=85") center / cover;
+    }
+
+    .story-content {
+      padding: 70px 12%;
+    }
+
+    .story-content h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 56px;
+      line-height: 1.05;
+      font-weight: 500;
+      margin-bottom: 25px;
+    }
+
+    .story-content p {
+      color: #64564c;
+      font-size: 13px;
+      line-height: 2;
+      margin-bottom: 25px;
+    }
+
+    .values {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      text-align: center;
+      gap: 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .value-item {
+      padding: 25px;
+    }
+
+    .value-item .symbol {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 38px;
+      color: var(--gold);
+    }
+
+    .value-item h3 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 25px;
+      margin: 8px 0;
+    }
+
+    .value-item p {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .contact {
+      background: var(--ivory);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .contact-copy h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 50px;
+      font-weight: 500;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    .contact-copy p {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .contact-detail {
+      margin: 17px 0;
+      font-size: 12px;
+    }
+
+    .contact-detail strong {
+      display: block;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-size: 9px;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 15px;
+      margin-bottom: 13px;
+      border: 1px solid #d9d0c4;
+      background: var(--cream);
+      outline: none;
+      font-size: 12px;
+    }
+
+    .contact-form textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .payment-section {
+      text-align: center;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .payment-section h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 43px;
+      font-weight: 500;
+    }
+
+    .payment-section p {
+      color: var(--muted);
+      font-size: 12px;
+      margin: 10px auto 25px;
+    }
+
+    .payment-demo {
+      max-width: 320px;
+      margin: auto;
+      padding: 25px;
+      border: 1px solid var(--border);
+      background: white;
+    }
+
+    .esewa-label {
+      font-weight: 700;
+      font-size: 25px;
+      color: #49a34b;
+      margin-bottom: 15px;
+    }
+
+    .demo-qr {
+      position: relative;
+      width: 190px;
+      height: 190px;
+      margin: 0 auto 15px;
+      padding: 12px;
+      background: white;
+      border: 1px solid #ddd;
+      display: grid;
+      grid-template-columns: repeat(13, 1fr);
+      gap: 2px;
+      overflow: hidden;
+    }
+
+    .demo-qr span {
+      background: #211b17;
+    }
+
+    .demo-qr span:nth-child(3n),
+    .demo-qr span:nth-child(5n+1),
+    .demo-qr span:nth-child(7n+2) {
+      background: white;
+    }
+
+    .demo-stamp {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: rgba(255,255,255,.88);
+      color: #a34444;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      transform: rotate(-28deg);
+      border-top: 2px solid #a34444;
+      border-bottom: 2px solid #a34444;
+    }
+
+    .demo-warning {
+      color: #a34444 !important;
+      font-weight: 600;
+      font-size: 10px !important;
+      letter-spacing: 1px;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #eee6dc;
+      padding: 65px 6% 25px;
+    }
+
+    .footer-grid {
+      max-width: 1300px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+    }
+
+    .footer-brand {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 43px;
+      letter-spacing: 7px;
+    }
+
+    .footer-grid p {
+      color: #bdb1a5;
+      font-size: 11px;
+      line-height: 2;
+      margin-top: 15px;
+      max-width: 280px;
+    }
+
+    .footer-grid h4 {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .footer-grid a {
+      display: block;
+      color: #c7bbb0;
+      font-size: 11px;
+      margin: 10px 0;
+    }
+
+    .footer-grid a:hover {
+      color: white;
+    }
+
+    .copyright {
+      border-top: 1px solid #443a33;
+      margin-top: 45px;
+      padding-top: 20px;
+      text-align: center;
+      color: #a99d92;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    /* CART AND WISHLIST DRAWERS */
+
+    .overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(0,0,0,.45);
+      display: none;
+    }
+
+    .overlay.open {
+      display: block;
+    }
+
+    .drawer {
+      position: fixed;
+      right: -450px;
+      top: 0;
+      height: 100%;
+      width: min(420px, 100%);
+      background: var(--cream);
+      z-index: 101;
+      padding: 25px;
+      overflow-y: auto;
+      transition: right .3s;
+    }
+
+    .drawer.open {
+      right: 0;
+    }
+
+    .drawer-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .drawer-header h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 30px;
+    }
+
+    .close-btn {
+      border: 0;
+      background: none;
+      font-size: 25px;
+    }
+
+    .cart-item {
+      display: grid;
+      grid-template-columns: 75px 1fr auto;
+      gap: 12px;
+      padding: 17px 0;
+      border-bottom: 1px solid var(--border);
+      align-items: center;
+    }
+
+    .cart-item img {
+      height: 85px;
+      object-fit: cover;
+    }
+
+    .cart-item h4 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 19px;
+    }
+
+    .cart-item p {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .quantity {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 7px;
+    }
+
+    .quantity button {
+      width: 23px;
+      height: 23px;
+      border: 1px solid var(--border);
+      background: white;
+    }
+
+    .remove-item {
+      border: 0;
+      background: none;
+      color: #a34444;
+      font-size: 11px;
+    }
+
+    .cart-total {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 0;
+      font-weight: 600;
+    }
+
+    .drawer .button {
+      width: 100%;
+      text-align: center;
+    }
+
+    .empty-message {
+      padding: 35px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* PRODUCT MODAL */
+
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(0,0,0,.65);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .modal-content {
+      background: var(--cream);
+      max-width: 800px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      position: relative;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-content img {
+      height: 100%;
+      min-height: 400px;
+      object-fit: cover;
+    }
+
+    .modal-info {
+      padding: 45px 30px;
+    }
+
+    .modal-info h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 37px;
+      font-weight: 500;
+    }
+
+    .modal-info p {
+      color: var(--muted);
+      font-size: 12px;
+      margin: 15px 0;
+      line-height: 1.9;
+    }
+
+    .modal-close {
+      position: absolute;
+      right: 15px;
+      top: 10px;
+      border: 0;
+      background: white;
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      font-size: 21px;
+      z-index: 2;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 25px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--dark);
+      color: white;
+      padding: 13px 25px;
+      z-index: 200;
+      font-size: 12px;
+      transition: .3s;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media(max-width: 950px) {
+      .nav-links {
+        gap: 15px;
+      }
+
+      .category-grid,
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .product-image {
+        height: 350px;
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media(max-width: 650px) {
+      .navbar {
+        min-height: 70px;
+        padding: 10px 5%;
+      }
+
+      .brand-name {
+        font-size: 29px;
+        letter-spacing: 5px;
+      }
+
+      .brand-subtitle {
+        font-size: 8px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: var(--cream);
+        padding: 25px;
+        flex-direction: column;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-actions {
+        gap: 10px;
+      }
+
+      .icon-button {
+        font-size: 10px;
+      }
+
+      .hero {
+        min-height: 570px;
+        background-position: 58% center;
+      }
+
+      .hero-content {
+        padding: 60px 7%;
+      }
+
+      .hero h1 {
+        font-size: 65px;
+      }
+
+      .section {
+        padding: 70px 5%;
+      }
+
+      .category-grid {
+        gap: 12px;
+      }
+
+      .category-card {
+        height: 260px;
+      }
+
+      .category-info h3 {
+        font-size: 23px;
+      }
+
+      .product-grid {
+        gap: 20px 12px;
+      }
+
+      .product-image {
+        height: 230px;
+      }
+
+      .product-info h3 {
+        font-size: 20px;
+      }
+
+      .product-actions {
+        flex-direction: column;
+      }
+
+      .story {
+        grid-template-columns: 1fr;
+      }
+
+      .story-image {
+        min-height: 380px;
+      }
+
+      .story-content {
+        padding: 55px 8%;
+      }
+
+      .story-content h2 {
+        font-size: 44px;
+      }
+
+      .values {
+        grid-template-columns: 1fr;
+        gap: 5px;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .contact-copy h2 {
+        font-size: 42px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 20px;
+      }
+
+      .modal-content {
+        grid-template-columns: 1fr;
+      }
+
+      .modal-content img {
+        height: 270px;
+        min-height: 0;
+      }
+
+      .modal-info {
+        padding: 25px;
+      }
+    }
+
+    @media(max-width: 390px) {
+      .product-image {
+        height: 190px;
+      }
+
+      .category-card {
+        height: 220px;
+      }
+
+      .nav-actions {
+        gap: 6px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="announcement">
+    An expression of elegance · Discover the SUBORA collection
+  </div>
+
+  <header>
+    <nav class="navbar">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+      <a href="#home" class="brand">
+        <div class="brand-name">SUBORA</div>
+        <div class="brand-subtitle">A LABEL BY SUBINA</div>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#shop">Shop</a>
+        <a href="#story">Our Story</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-button" id="wishlistOpen">
+          ♡ <span class="count" id="wishlistCount">0</span>
+        </button>
+        <button class="icon-button" id="cartOpen">
+          BAG <span class="count" id="cartCount">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">A new perspective on elegance</div>
+        <h1>Carry Your<br>Own Elegance.</h1>
+        <p>
+          Thoughtfully selected handbags for every occasion.
+          Discover timeless silhouettes and a touch of individuality.
+        </p>
+        <a href="#shop" class="button button-light">Explore Collection</a>
+      </div>
+    </section>
+
+    <!-- BRAND INTRO -->
+    <section class="section">
+      <div class="intro">
+        <div class="section-heading">
+          <div class="eyebrow">The SUBORA philosophy</div>
+          <h2>Elegance in Every Detail</h2>
+        </div>
+        <p>
+          A handbag is more than an accessory. It is an expression
+          of personality, confidence and the little details that
+          make every moment memorable.
+        </p>
+      </div>
+    </section>
+
+    <!-- COLLECTION CATEGORIES -->
+    <section class="section categories" id="collections">
+      <div class="section-heading">
+        <div class="eyebrow">Explore our world</div>
+        <h2>Discover the Collections</h2>
+        <p>Find a silhouette for every story and every occasion.</p>
+      </div>
+
+      <div class="category-grid">
+        <a href="#shop" class="category-card" data-category-link="Western">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=85" alt="Elegant western handbag">
+          <div class="category-info">
+            <h3>Western Edit</h3>
+            <span>Modern classics</span>
+          </div>
+        </a>
+
+        <a href="#shop" class="category-card" data-category-link="Traditional">
+          <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=85" alt="Traditional style bag">
+          <div class="category-info">
+            <h3>Traditional</h3>
+            <span>Heritage inspired</span>
+          </div>
+        </a>
+
+        <a href="#shop" class="category-card" data-category-link="Bridal">
+          <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=700&q=85" alt="Elegant occasion bag">
+          <div class="category-info">
+            <h3>Bridal & Occasion</h3>
+            <span>For your special moments</span>
+          </div>
+        </a>
+
+        <a href="#shop" class="category-card" data-category-link="Everyday">
+          <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=85" alt="Everyday handbag">
+          <div class="category-info">
+            <h3>Everyday Edit</h3>
+            <span>Everyday sophistication</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section shop-section" id="shop">
+      <div class="section-heading">
+        <div class="eyebrow">The handbag collection</div>
+        <h2>Find Your Signature Piece</h2>
+        <p>Explore selected designs for your everyday and occasion wardrobe.</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="All">All Bags</button>
+        <button class="filter-btn" data-filter="Western">Western</button>
+        <button class="filter-btn" data-filter="Traditional">Traditional</button>
+        <button class="filter-btn" data-filter="Bridal">Bridal</button>
+        <button class="filter-btn" data-filter="Everyday">Everyday</button>
+        <button class="filter-btn" data-filter="Party">Party</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- BRAND STORY -->
+    <section class="story" id="story">
+      <div class="story-image" role="img" aria-label="Fashion handbag editorial photograph"></div>
+      <div class="story-content">
+        <div class="eyebrow">A label by Subina</div>
+        <h2>Style That Speaks Without Words.</h2>
+        <p>
+          SUBORA celebrates the beauty of personal style.
+          From everyday essentials to statement pieces for
+          special occasions, our collection is designed around
+          the idea that elegance should feel effortless.
+        </p>
+        <p>
+          Inspired by modern fashion and South Asian aesthetics,
+          SUBORA brings together contemporary silhouettes and
+          traditional charm.
+        </p>
+        <a href="#shop" class="button">Discover SUBORA</a>
+      </div>
+    </section>
+
+    <!-- BRAND VALUES -->
+    <section class="section">
+      <div class="section-heading">
+        <div class="eyebrow">The details matter</div>
+        <h2>The SUBORA Experience</h2>
+      </div>
+
+      <div class="values">
+        <div class="value-item">
+          <div class="symbol">01</div>
+          <h3>Thoughtful Style</h3>
+          <p>Pieces selected to complement your individual style.</p>
+        </div>
+        <div class="value-item">
+          <div class="symbol">02</div>
+          <h3>Every Occasion</h3>
+          <p>From everyday moments to celebrations worth remembering.</p>
+        </div>
+        <div class="value-item">
+          <div class="symbol">03</div>
+          <h3>Timeless Appeal</h3>
+          <p>Elegant designs that go beyond passing trends.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAYMENT DEMO -->
+    <section class="section" id="payment">
+      <div class="payment-section">
+        <div class="section-heading">
+          <div class="eyebrow">Payment information</div>
+          <h2>Simple & Convenient</h2>
+          <p>
+            For this website demonstration, the payment section
+            displays a sample eSewa-style visual only.
+          </p>
+        </div>
+
+        <div class="payment-demo">
+          <div class="esewa-label">eSewa</div>
+          <div class="demo-qr" id="demoQr" aria-label="Decorative non-functional demo pattern">
+            <div class="demo-stamp">DEMO ONLY</div>
+          </div>
+          <p class="demo-warning">NOT A REAL PAYMENT QR CODE</p>
+          <p>This decorative pattern cannot be scanned or used to make a payment.</p>
+          <a class="button" href="https://wa.me/9779800000000" target="_blank" rel="noopener">
+            Contact to Order
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="section-heading">
+        <div class="eyebrow">We would love to hear from you</div>
+        <h2>Get in Touch</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-copy">
+          <h2>Let's Find Your Perfect Bag.</h2>
+          <p>
+            Have a question about a design, an order or a collection?
+            Reach out to us. We would be happy to help.
+          </p>
+
+          <div class="contact-detail">
+            <strong>Email</strong>
+            <a href="mailto:subora@gmail.com">subora@gmail.com</a>
+          </div>
+
+          <div class="contact-detail">
+            <strong>WhatsApp</strong>
+            <a href="https://wa.me/9779800000000" target="_blank" rel="noopener">
+              +977 9800000000
+            </a>
+          </div>
+
+          <div class="contact-detail">
+            <strong>Brand</strong>
+            SUBORA – A Label by Subina
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="contactName" placeholder="Your Name" required>
+          <input type="email" id="contactEmail" placeholder="Your Email" required>
+          <input type="text" id="contactSubject" placeholder="Subject">
+          <textarea id="contactMessage" placeholder="Write your message..." required></textarea>
+          <button type="submit" class="button">Send Message</button>
+          <p style="font-size:10px;color:#81766c;margin-top:12px">
+            This form opens your email application to send your message.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">SUBORA</div>
+        <div style="font-size:9px;letter-spacing:3px">A LABEL BY SUBINA</div>
+        <p>
+          Carry Your Own Elegance. Discover handbags that celebrate
+          individuality, timeless style and thoughtful details.
+        </p>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#shop">Shop All Bags</a>
+        <a href="#story">Our Story</a>
+      </div>
+
+      <div>
+        <h4>Customer Care</h4>
+        <a href="#contact">Contact Us</a>
+        <a href="#payment">Payment Information</a>
+        <a href="https://wa.me/9779800000000" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+
+      <div>
+        <h4>Connect</h4>
+        <a href="mailto:subora@gmail.com">Email</a>
+        <a href="https://wa.me/9779800000000" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> SUBORA – A Label by Subina. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- DRAWER OVERLAY -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- CART DRAWER -->
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <h2>Your Shopping Bag</h2>
+      <button class="close-btn" id="cartClose" aria-label="Close cart">×</button>
+    </div>
+    <div id="cartItems"></div>
+    <div id="cartSummary"></div>
+  </aside>
+
+  <!-- WISHLIST DRAWER -->
+  <aside class="drawer" id="wishlistDrawer">
+    <div class="drawer-header">
+      <h2>Your Wishlist</h2>
+      <button class="close-btn" id="wishlistClose" aria-label="Close wishlist">×</button>
+    </div>
+    <div id="wishlistItems"></div>
+  </aside>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close details">×</button>
+      <img id="modalImage" src="" alt="Product photograph">
+      <div class="modal-info">
+        <div class="product-category" id="modalCategory"></div>
+        <h2 id="modalName"></h2>
+        <div class="price" id="modalPrice"></div>
+        <p id="modalDescription"></p>
+        <button class="button" id="modalAdd">Add to Bag</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+    // -------------------------------------
+    // PRODUCT CATALOGUE
+    // -------------------------------------
+
+    const products = [
+      {
+        id: 1,
+        name: "The Classic Tote",
+        category: "Everyday",
+        price: 3200,
+        tag: "Bestseller",
+        image: "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=85",
+        description: "A versatile tote silhouette for everyday styling. An elegant choice for work, outings and daily essentials."
+      },
+      {
+        id: 2,
+        name: "The City Shoulder",
+        category: "Western",
+        price: 2850,
+        tag: "New",
+        image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=85",
+        description: "A refined shoulder bag with a contemporary look. Designed to complement both casual and elevated outfits."
+      },
+      {
+        id: 3,
+        name: "The Evening Clutch",
+        category: "Party",
+        price: 2200,
+        tag: "Occasion",
+        image: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=800&q=85",
+        description: "A statement-inspired evening accessory for dinners, celebrations and special occasions."
+      },
+      {
+        id: 4,
+        name: "The Heritage Potli",
+        category: "Traditional",
+        price: 1800,
+        tag: "Traditional",
+        image: "https://images.unsplash.com/photo-1614179689702-355944cd0918?auto=format&fit=crop&w=800&q=85",
+        description: "A traditional-inspired bag for festive dressing, celebrations and cultural occasions."
+      },
+      {
+        id: 5,
+        name: "The Signature Mini",
+        category: "Western",
+        price: 2450,
+        tag: "Popular",
+        image: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=85",
+        description: "A compact handbag with a polished look. A stylish companion for days when you want to travel light."
+      },
+      {
+        id: 6,
+        name: "The Bridal Charm",
+        category: "Bridal",
+        price: 3400,
+        tag: "Special",
+        image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=85",
+        description: "An occasion-inspired accessory for weddings, receptions and memorable celebrations."
+      },
+      {
+        id: 7,
+        name: "The Everyday Crossbody",
+        category: "Everyday",
+        price: 1950,
+        tag: "Essential",
+        image: "https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=800&q=85",
+        description: "A practical crossbody-inspired design for daily errands, travel and relaxed outings."
+      },
+      {
+        id: 8,
+        name: "The Celebration Bag",
+        category: "Party",
+        price: 2600,
+        tag: "Occasion",
+        image: "https://images.unsplash.com/photo-1564422170194-896b89110ef8?auto=format&fit=crop&w=800&q=85",
+        description: "A stylish occasion bag to bring a finishing touch to your party and celebration outfits."
+      }
+    ];
+
+    let cart = [];
+    let wishlist = [];
+    let activeProduct = null;
+
+    const productGrid = document.getElementById("productGrid");
+    const cartDrawer = document.getElementById("cartDrawer");
+    const wishlistDrawer = document.getElementById("wishlistDrawer");
+    const overlay = document.getElementById("overlay");
+    const productModal = document.getElementById("productModal");
+
+    // -------------------------------------
+    // FORMAT CURRENCY
+    // -------------------------------------
+
+    function money(amount) {
+      return "NPR " + amount.toLocaleString("en-IN");
+    }
+
+    // -------------------------------------
+    // PRODUCT DISPLAY
+    // -------------------------------------
+
+    function renderProducts(category = "All") {
+      const filtered = category === "All"
+        ? products
+        : products.filter(product => product.category === category);
+
+      productGrid.innerHTML = "";
+
+      if (!filtered.length) {
+        productGrid.innerHTML = "<p>No products found in this collection.</p>";
+        return;
+      }
+
+      filtered.forEach(product => {
+        const isSaved = wishlist.includes(product.id);
+
+        const card = document.createElement("article");
+        card.className = "product-card";
+
+        card.innerHTML = `
+          <div class="product-image">
+            <img src="${product.image}" alt="${product.name}" loading="lazy">
+            <span class="product-tag">${product.tag}</span>
+            <button class="wishlist-btn ${isSaved ? "selected" : ""}"
+              data-wishlist="${product.id}" aria-label="Add ${product.name} to wishlist">
+              ${isSaved ? "♥" : "♡"}
+            </button>
+          </div>
+          <div class="product-info">
+            <div class="product-category">${product.category}</div>
+            <h3>${product.name}</h3>
+            <div class="price">${money(product.price)}</div>
+            <div class="product-actions">
+              <button class="small-btn" data-details="${product.id}">View Details</button>
+              <button class="small-btn primary" data-add="${product.id}">Add to Bag</button>
+            </div>
+          </div>
+        `;
+
+        productGrid.appendChild(card);
+      });
+    }
+
+    // -------------------------------------
+    // FILTER BUTTONS
+    // -------------------------------------
+
+    document.getElementById("filters").addEventListener("click", event => {
+      const button = event.target.closest("[data-filter]");
+      if (!button) return;
+
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.classList.remove("active");
+      });
+
+      button.classList.add("active");
+      renderProducts(button.dataset.filter);
+    });
+
+    document.querySelectorAll("[data-category-link]").forEach(link => {
+      link.addEventListener("click", () => {
+        const category = link.dataset.categoryLink;
+
+        document.querySelectorAll(".filter-btn").forEach(btn => {
+          btn.classList.toggle("active", btn.dataset.filter === category);
+        });
+
+        renderProducts(category);
+      });
+    });
+
+    // -------------------------------------
+    // PRODUCT ACTIONS
+    // -------------------------------------
+
+    productGrid.addEventListener("click", event => {
+      const addButton = event.target.closest("[data-add]");
+      const detailButton = event.target.closest("[data-details]");
+      const wishButton = event.target.closest("[data-wishlist]");
+
+      if (addButton) {
+        addToCart(Number(addButton.dataset.add));
+      }
+
+      if (detailButton) {
+        openProduct(Number(detailButton.dataset.details));
+      }
+
+      if (wishButton) {
+        toggleWishlist(Number(wishButton.dataset.wishlist));
+      }
+    });
+
+    // -------------------------------------
+    // SHOPPING CART
+    // -------------------------------------
+
+    function addToCart(id) {
+      const product = products.find(item => item.id === id);
+      if (!product) return;
+
+      const existing = cart.find(item => item.id === id);
+
+      if (existing) {
+        existing.quantity += 1;
+      } else {
+        cart.push({ ...product, quantity: 1 });
+      }
+
+      updateCart();
+      showToast(product.name + " added to your bag.");
+    }
+
+    function updateCart() {
+      const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+
+      document.getElementById("cartCount").textContent = totalItems;
+
+      const cartItems = document.getElementById("cartItems");
+      const cartSummary = document.getElementById("cartSummary");
+
+      if (!cart.length) {
+        cartItems.innerHTML = '<div class="empty-message">Your shopping bag is currently empty.</div>';
+        cartSummary.innerHTML = "";
+        return;
+      }
+
+      cartItems.innerHTML = cart.map(item => `
+        <div class="cart-item">
+          <img src="${item.image}" alt="${item.name}">
+          <div>
+            <h4>${item.name}</h4>
+            <p>${money(item.price)}</p>
+            <div class="quantity">
+              <button data-quantity="${item.id}" data-change="-1">−</button>
+              <span>${item.quantity}</span>
+              <button data-quantity="${item.id}" data-change="1">+</button>
+            </div>
+          </div>
+          <button class="remove-item" data-remove="${item.id}">Remove</button>
+        </div>
+      `).join("");
+
+      const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+
+      cartSummary.innerHTML = `
+        <div class="cart-total">
+          <span>Subtotal</span>
+          <span>${money(total)}</span>
+        </div>
+        <p style="font-size:10px;color:#81766c;margin-bottom:15px">
+          Delivery charges, if applicable, can be confirmed when ordering.
+        </p>
+        <button class="button" id="whatsappCheckout">Order via WhatsApp</button>
+      `;
+
+      document.getElementById("whatsappCheckout").addEventListener("click", checkoutWhatsApp);
+    }
+
+    document.getElementById("cartItems").addEventListener("click", event => {
+      const quantityButton = event.target.closest("[data-quantity]");
+      const removeButton = event.target.closest("[data-remove]");
+
+      if (quantityButton) {
+        const id = Number(quantityButton.dataset.quantity);
+        const change = Number(quantityButton.dataset.change);
+        const item = cart.find(product => product.id === id);
+
+        if (item) {
+          item.quantity += change;
+          if (item.quantity <= 0) {
+            cart = cart.filter(product => product.id !== id);
+          }
+        }
+
+        updateCart();
+      }
+
+      if (removeButton) {
+        const id = Number(removeButton.dataset.remove);
+        cart = cart.filter(product => product.id !== id);
+        updateCart();
+        showToast("Item removed from your bag.");
+      }
+    });
+
+    function checkoutWhatsApp() {
+      if (!cart.length) return;
+
+      const lines = cart.map(item =>
+        `${item.name} x ${item.quantity} = ${money(item.price * item.quantity)}`
+      );
+
+      const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+
+      const message =
+        "Hello SUBORA! I would like to place an order:\n\n" +
+        lines.join("\n") +
+        "\n\nTotal: " + money(total) +
+        "\n\nPlease confirm availability and delivery details.";
+
+      const url = "https://wa.me/9779800000000?text=" + encodeURIComponent(message);
+
+      window.open(url, "_blank", "noopener");
+    }
+
+    // -------------------------------------
+    // WISHLIST
+    // -------------------------------------
+
+    function toggleWishlist(id) {
+      if (wishlist.includes(id)) {
+        wishlist = wishlist.filter(item => item !== id);
+        showToast("Removed from your wishlist.");
+      } else {
+        wishlist.push(id);
+        showToast("Added to your wishlist.");
+      }
+
+      updateWishlist();
+      renderProducts(document.querySelector(".filter-btn.active")?.dataset.filter || "All");
+    }
+
+    function updateWishlist() {
+      document.getElementById("wishlistCount").textContent = wishlist.length;
+
+      const container = document.getElementById("wishlistItems");
+
+      if (!wishlist.length) {
+        container.innerHTML = '<div class="empty-message">Your wishlist is waiting for your favourites.</div>';
+        return;
+      }
+
+      container.innerHTML = wishlist.map(id => {
+        const product = products.find(item => item.id === id);
+
+        return `
+          <div class="cart-item">
+            <img src="${product.image}" alt="${product.name}">
+            <div>
+              <h4>${product.name}</h4>
+              <p>${money(product.price)}</p>
+              <button class="small-btn primary" data-wish-add="${id}">Add to Bag</button>
+            </div>
+            <button class="remove-item" data-wish-remove="${id}">Remove</button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    document.getElementById("wishlistItems").addEventListener("click", event => {
+      const add = event.target.closest("[data-wish-add]");
+      const remove = event.target.closest("[data-wish-remove]");
+
+      if (add) {
+        addToCart(Number(add.dataset.wishAdd));
+      }
+
+      if (remove) {
+        wishlist = wishlist.filter(id => id !== Number(remove.dataset.wishRemove));
+        updateWishlist();
+        renderProducts(document.querySelector(".filter-btn.active")?.dataset.filter || "All");
+      }
+    });
+
+    // -------------------------------------
+    // PRODUCT DETAILS MODAL
+    // -------------------------------------
+
+    function openProduct(id) {
+      activeProduct = products.find(product => product.id === id);
+      if (!activeProduct) return;
+
+      document.getElementById("modalImage").src = activeProduct.image;
+      document.getElementById("modalImage").alt = activeProduct.name;
+      document.getElementById("modalName").textContent = activeProduct.name;
+      document.getElementById("modalCategory").textContent = activeProduct.category;
+      document.getElementById("modalPrice").textContent = money(activeProduct.price);
+      document.getElementById("modalDescription").textContent = activeProduct.description;
+
+      productModal.classList.add("open");
+    }
+
+    document.getElementById("modalAdd").addEventListener("click", () => {
+      if (activeProduct) {
+        addToCart(activeProduct.id);
+        productModal.classList.remove("open");
+      }
+    });
+
+    document.getElementById("modalClose").addEventListener("click", () => {
+      productModal.classList.remove("open");
+    });
+
+    productModal.addEventListener("click", event => {
+      if (event.target === productModal) {
+        productModal.classList.remove("open");
+      }
+    });
+
+    // -------------------------------------
+    // DRAWER CONTROLS
+    // -------------------------------------
+
+    function openDrawer(drawer) {
+      cartDrawer.classList.remove("open");
+      wishlistDrawer.classList.remove("open");
+
+      drawer.classList.add("open");
+      overlay.classList.add("open");
+    }
+
+    function closeDrawers() {
+      cartDrawer.classList.remove("open");
+      wishlistDrawer.classList.remove("open");
+      overlay.classList.remove("open");
+    }
+
+    document.getElementById("cartOpen").addEventListener("click", () => {
+      updateCart();
+      openDrawer(cartDrawer);
+    });
+
+    document.getElementById("wishlistOpen").addEventListener("click", () => {
+      updateWishlist();
+      openDrawer(wishlistDrawer);
+    });
+
+    document.getElementById("cartClose").addEventListener("click", closeDrawers);
+    document.getElementById("wishlistClose").addEventListener("click", closeDrawers);
+    overlay.addEventListener("click", closeDrawers);
+
+    // -------------------------------------
+    // MOBILE MENU
+    // -------------------------------------
+
+    document.getElementById("menuToggle").addEventListener("click", () => {
+      document.getElementById("navLinks").classList.toggle("open");
+    });
+
+    document.querySelectorAll("#navLinks a").forEach(link => {
+      link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("open");
+      });
+    });
+
+    // -------------------------------------
+    // CONTACT FORM
+    // -------------------------------------
+
+    document.getElementById("contactForm").addEventListener("submit", event => {
+      event.preventDefault();
+
+      const name = document.getElementById("contactName").value.trim();
+      const email = document.getElementById("contactEmail").value.trim();
+      const subject = document.getElementById("contactSubject").value.trim() || "SUBORA Website Inquiry";
+      const message = document.getElementById("contactMessage").value.trim();
+
+      const body =
+        "Name: " + name +
+        "\nEmail: " + email +
+        "\n\nMessage:\n" + message;
+
+      const mailto =
+        "mailto:subora@gmail.com" +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+
+      window.location.href = mailto;
+    });
+
+    // -------------------------------------
+    // DEMO QR DECORATIVE PATTERN
+    // -------------------------------------
+
+    const demoQr = document.getElementById("demoQr");
+
+    for (let i = 0; i < 169; i++) {
+      const square = document.createElement("span");
+      demoQr.insertBefore(square, demoQr.firstChild);
+    }
+
+    // -------------------------------------
+    // TOAST MESSAGE
+    // -------------------------------------
+
+    let toastTimer;
+
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      toast.textContent = message;
+      toast.classList.add("show");
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove("show");
+      }, 2400);
+    }
+
+    // -------------------------------------
+    // INITIALIZE WEBSITE
+    // -------------------------------------
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    renderProducts();
+    updateCart();
+    updateWishlist();
+  </script>
+
+</body>
+</html>
