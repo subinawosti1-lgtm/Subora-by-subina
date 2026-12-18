@@ -2039,9 +2039,12 @@
     // DEMO QR DECORATIVE PATTERN
     // -------------------------------------
 
-   <div class="demo-qr" id="demoQr">
-  <img src="subora-esewa-qr.jpg" alt="SUBORA eSewa Payment QR">
-</div>
+ const demoQr = document.getElementById("demoQr");
+
+for (let i = 0; i < 169; i++) {
+  const square = document.createElement("span");
+  demoQr.insertBefore(square, demoQr.firstChild);
+}
 
     // -------------------------------------
     // TOAST MESSAGE
