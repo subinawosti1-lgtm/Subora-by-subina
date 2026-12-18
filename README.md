@@ -12,13 +12,11 @@ Discover a thoughtfully curated collection of bags, from modern Western handbags
 
 ## Our Collections
 
-| Collection | Description |
-|---|---|
-| Western & Contemporary | Modern handbags, shoulder bags and crossbody bags |
-| Traditional & Desi | Elegant potli bags and embroidered designs |
-| Bridal & Wedding | Sophisticated bridal clutches and occasion bags |
-| Everyday & Casual | Practical and stylish everyday essentials |
-| Party & Evening | Statement bags for special occasions |
+- **Western & Contemporary Bags** – Modern handbags, shoulder bags and crossbody bags.
+- **Traditional & Desi Bags** – Elegant potli bags and embroidered designs.
+- **Bridal & Wedding Bags** – Sophisticated bridal clutches and occasion bags.
+- **Everyday & Casual Bags** – Practical and stylish everyday essentials.
+- **Party & Evening Bags** – Statement bags for special occasions.
 
 ---
 
@@ -28,6 +26,8 @@ At SUBORA, we believe a bag is more than an accessory. It is an expression of pe
 
 Our collections bring together contemporary fashion, traditional inspiration and timeless elegance.
 
+---
+
 ## Explore SUBORA
 
 Discover different styles, explore our collections and find the perfect bag for every occasion.
@@ -35,9 +35,3 @@ Discover different styles, explore our collections and find the perfect bag for 
 **SUBORA — A Label by Subina.**
 
 *Carry Your Own Elegance.*
-- **Founder / Brand Signature:** Subina
-- **Category:** Fashion & Accessories
-- **Website:** Online Bag Store
-- **Technologies:** HTML, CSS and JavaScript
-- **Analytics:** Google Analytics 4
-- **Project:** Digital Marketing Practicum
